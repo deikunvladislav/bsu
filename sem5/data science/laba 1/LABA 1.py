@@ -366,6 +366,7 @@ def main():
 
     strong_n = find_strong_correlations(corr_n, pvals_n, methods_n, threshold=0.7)
     save_table(strong_n, '11_сильные_корреляции_нормированные')
+    save_pickle(strong_n, 'strong_corr')
 
     plot_corr_heatmap(
         corr_n,

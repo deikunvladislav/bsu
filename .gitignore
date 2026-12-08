@@ -63,6 +63,7 @@ boost/
 *.enc
 *.xlsx
 *.pkl
+*.csv
 
 # === exclude images ===
 *.png
